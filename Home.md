@@ -1,7 +1,7 @@
 Welcome to the yaoqianshu wiki!
 ##接口文档
 ###一、收书
-#### 1、获取轮播图片请求 /api/v1/xxx/list   （已完成）
+#### 1、temp,获取xxx请求 /api/v1/xxx/list   （已完成）
 |key|说明|
 |---|---|
 |deviceId|发送请求的设备id（非必须）|
